@@ -31,7 +31,7 @@ if (form) {
       ...materialRequirements.map(([label, value]) => `${label}: ${value}`)
     ].join('%0D%0A');
 
-    const mailtoLink = `mailto:pranay01996@gmail.com?subject=Enquiry%20Lead&body=${body}`;
+    const mailtoLink = `mailto:rajvic88@gmail.com?subject=Enquiry%20Lead&body=${body}`;
 
     window.location.href = mailtoLink;
     message.textContent = 'Your enquiry is being prepared in your email app.';
